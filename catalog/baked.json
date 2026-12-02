@@ -89591,6 +89591,112 @@
      "duration": 327.314
     }
    ]
+  },
+  {
+   "message_id": 1223,
+   "message_date": "2026-12-02T06:43:10+00:00",
+   "tracks": [
+    {
+     "id": "39ce4d593652",
+     "title": "Shape-changer",
+     "artist": "Fogweaver",
+     "thumbnail": "https://f4.bcbits.com/img/a3792237737_5.jpg",
+     "webpage_url": "https://thefogweaver.bandcamp.com/track/shape-changer-2",
+     "album": "Dragonfly",
+     "album_url": "https://thefogweaver.bandcamp.com/album/dragonfly",
+     "duration": 247.04
+    },
+    {
+     "id": "10abda319c22",
+     "title": "Gleaming Like a Firefly Across the Meadow",
+     "artist": "Fogweaver",
+     "thumbnail": "https://f4.bcbits.com/img/a3792237737_5.jpg",
+     "webpage_url": "https://thefogweaver.bandcamp.com/track/gleaming-like-a-firefly-across-the-meadow",
+     "album": "Dragonfly",
+     "album_url": "https://thefogweaver.bandcamp.com/album/dragonfly",
+     "duration": 264.612
+    },
+    {
+     "id": "5e318017c7a3",
+     "title": "To Choose Freedom",
+     "artist": "Fogweaver",
+     "thumbnail": "https://f4.bcbits.com/img/a3792237737_5.jpg",
+     "webpage_url": "https://thefogweaver.bandcamp.com/track/to-choose-freedom",
+     "album": "Dragonfly",
+     "album_url": "https://thefogweaver.bandcamp.com/album/dragonfly",
+     "duration": 238.121
+    },
+    {
+     "id": "ec4549ba1976",
+     "title": "Flying on the Winds of the World",
+     "artist": "Fogweaver",
+     "thumbnail": "https://f4.bcbits.com/img/a3792237737_5.jpg",
+     "webpage_url": "https://thefogweaver.bandcamp.com/track/flying-on-the-winds-of-the-world",
+     "album": "Dragonfly",
+     "album_url": "https://thefogweaver.bandcamp.com/album/dragonfly",
+     "duration": 305.215
+    },
+    {
+     "id": "47e443ab19a2",
+     "title": "Those Who Cannot Die Can Never Be Reborn",
+     "artist": "Fogweaver",
+     "thumbnail": "https://f4.bcbits.com/img/a3792237737_5.jpg",
+     "webpage_url": "https://thefogweaver.bandcamp.com/track/those-who-cannot-die-can-never-be-reborn",
+     "album": "Dragonfly",
+     "album_url": "https://thefogweaver.bandcamp.com/album/dragonfly",
+     "duration": 238.806
+    },
+    {
+     "id": "faa87ee48211",
+     "title": "Ekavroe Ai Oelwantar",
+     "artist": "Fogweaver",
+     "thumbnail": "https://f4.bcbits.com/img/a3792237737_5.jpg",
+     "webpage_url": "https://thefogweaver.bandcamp.com/track/ekavroe-ai-oelwantar",
+     "album": "Dragonfly",
+     "album_url": "https://thefogweaver.bandcamp.com/album/dragonfly",
+     "duration": 326.217
+    },
+    {
+     "id": "25a4195a7496",
+     "title": "A Glitter of Gold Scales and Talons",
+     "artist": "Fogweaver",
+     "thumbnail": "https://f4.bcbits.com/img/a3792237737_5.jpg",
+     "webpage_url": "https://thefogweaver.bandcamp.com/track/a-glitter-of-gold-scales-and-talons",
+     "album": "Dragonfly",
+     "album_url": "https://thefogweaver.bandcamp.com/album/dragonfly",
+     "duration": 295.311
+    },
+    {
+     "id": "d8c0e0c87303",
+     "title": "Orm Irian",
+     "artist": "Fogweaver",
+     "thumbnail": "https://f4.bcbits.com/img/a3792237737_5.jpg",
+     "webpage_url": "https://thefogweaver.bandcamp.com/track/orm-irian",
+     "album": "Dragonfly",
+     "album_url": "https://thefogweaver.bandcamp.com/album/dragonfly",
+     "duration": 370.846
+    },
+    {
+     "id": "b979cf3b5594",
+     "title": "Breathe Back the Breath That Made Me Live",
+     "artist": "Fogweaver",
+     "thumbnail": "https://f4.bcbits.com/img/a3792237737_5.jpg",
+     "webpage_url": "https://thefogweaver.bandcamp.com/track/breathe-back-the-breath-that-made-me-live",
+     "album": "Dragonfly",
+     "album_url": "https://thefogweaver.bandcamp.com/album/dragonfly",
+     "duration": 320.041
+    },
+    {
+     "id": "8a9aeb4e28c6",
+     "title": "It's Okay to Cry",
+     "artist": "Fogweaver",
+     "thumbnail": "https://f4.bcbits.com/img/a3792237737_5.jpg",
+     "webpage_url": "https://thefogweaver.bandcamp.com/track/its-okay-to-cry",
+     "album": "Dragonfly",
+     "album_url": "https://thefogweaver.bandcamp.com/album/dragonfly",
+     "duration": 329.201
+    }
+   ]
   }
  ]
 }
