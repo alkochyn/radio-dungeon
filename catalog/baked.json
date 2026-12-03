@@ -89793,6 +89793,82 @@
      "duration": 174.199
     }
    ]
+  },
+  {
+   "message_id": 1225,
+   "message_date": "2026-12-03T19:09:59+00:00",
+   "tracks": [
+    {
+     "id": "01c4f3d6de00",
+     "title": "Follow Me",
+     "artist": "Fangga",
+     "thumbnail": "https://f4.bcbits.com/img/a1506077340_5.jpg",
+     "webpage_url": "https://fangga.bandcamp.com/track/follow-me",
+     "album": "Follow Me",
+     "album_url": "https://fangga.bandcamp.com/album/follow-me",
+     "duration": 208
+    },
+    {
+     "id": "2ea896fcd1ff",
+     "title": "Farewell to the Familiar",
+     "artist": "Fangga",
+     "thumbnail": "https://f4.bcbits.com/img/a1506077340_5.jpg",
+     "webpage_url": "https://fangga.bandcamp.com/track/farewell-to-the-familiar",
+     "album": "Follow Me",
+     "album_url": "https://fangga.bandcamp.com/album/follow-me",
+     "duration": 260.664
+    },
+    {
+     "id": "f6950c52062c",
+     "title": "Ashes in the Morning",
+     "artist": "Fangga",
+     "thumbnail": "https://f4.bcbits.com/img/a1506077340_5.jpg",
+     "webpage_url": "https://fangga.bandcamp.com/track/ashes-in-the-morning",
+     "album": "Follow Me",
+     "album_url": "https://fangga.bandcamp.com/album/follow-me",
+     "duration": 311.098
+    },
+    {
+     "id": "8f6d696716e5",
+     "title": "Arise, Creatures!",
+     "artist": "Fangga",
+     "thumbnail": "https://f4.bcbits.com/img/a1506077340_5.jpg",
+     "webpage_url": "https://fangga.bandcamp.com/track/arise-creatures",
+     "album": "Follow Me",
+     "album_url": "https://fangga.bandcamp.com/album/follow-me",
+     "duration": 241.044
+    },
+    {
+     "id": "236d98a8c618",
+     "title": "The Mad King of Mummelsee",
+     "artist": "Fangga",
+     "thumbnail": "https://f4.bcbits.com/img/a1506077340_5.jpg",
+     "webpage_url": "https://fangga.bandcamp.com/track/the-mad-king-of-mummelsee",
+     "album": "Follow Me",
+     "album_url": "https://fangga.bandcamp.com/album/follow-me",
+     "duration": 304.334
+    },
+    {
+     "id": "9e9025222c1a",
+     "title": "Over Mountains and Mountains",
+     "artist": "Fangga",
+     "thumbnail": "https://f4.bcbits.com/img/a1506077340_5.jpg",
+     "webpage_url": "https://fangga.bandcamp.com/track/over-mountains-and-mountains",
+     "album": "Follow Me",
+     "album_url": "https://fangga.bandcamp.com/album/follow-me",
+     "duration": 255.846
+    },
+    {
+     "id": "6b9f18fc19a2",
+     "title": "Wanderer (reprise)",
+     "artist": "Fangga",
+     "thumbnail": "https://f4.bcbits.com/img/a1506077340_5.jpg",
+     "webpage_url": "https://fangga.bandcamp.com/track/wanderer-reprise",
+     "album": "Follow Me",
+     "album_url": "https://fangga.bandcamp.com/album/follow-me",
+     "duration": 201.842
+    }
+   ]
   }
  ]
 }
