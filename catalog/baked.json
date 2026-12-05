@@ -89869,6 +89869,42 @@
      "duration": 201.842
     }
    ]
+  },
+  {
+   "message_id": 1226,
+   "message_date": "2026-12-05T21:35:48+00:00",
+   "tracks": [
+    {
+     "id": "0320517411ec",
+     "title": "Omens in Frigid Air",
+     "artist": "Sylvan Shades",
+     "thumbnail": "https://f4.bcbits.com/img/a3098780984_5.jpg",
+     "webpage_url": "https://sylvanshades.bandcamp.com/track/omens-in-frigid-air",
+     "album": "Subnivean Nights",
+     "album_url": "https://sylvanshades.bandcamp.com/album/subnivean-nights",
+     "duration": 208.635
+    },
+    {
+     "id": "9b420c313c75",
+     "title": "Glacial Travails",
+     "artist": "Sylvan Shades",
+     "thumbnail": "https://f4.bcbits.com/img/a3098780984_5.jpg",
+     "webpage_url": "https://sylvanshades.bandcamp.com/track/glacial-travails",
+     "album": "Subnivean Nights",
+     "album_url": "https://sylvanshades.bandcamp.com/album/subnivean-nights",
+     "duration": 243.362
+    },
+    {
+     "id": "fb753f6b171d",
+     "title": "Boreal Embrace",
+     "artist": "Sylvan Shades",
+     "thumbnail": "https://f4.bcbits.com/img/a3098780984_5.jpg",
+     "webpage_url": "https://sylvanshades.bandcamp.com/track/boreal-embrace",
+     "album": "Subnivean Nights",
+     "album_url": "https://sylvanshades.bandcamp.com/album/subnivean-nights",
+     "duration": 237.417
+    }
+   ]
   }
  ]
 }
