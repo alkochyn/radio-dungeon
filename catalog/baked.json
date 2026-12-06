@@ -89905,6 +89905,102 @@
      "duration": 237.417
     }
    ]
+  },
+  {
+   "message_id": 1227,
+   "message_date": "2026-12-06T18:55:12+00:00",
+   "tracks": [
+    {
+     "id": "b8b618ad5b9e",
+     "title": "Gates to the Hidden World",
+     "artist": "Arx Magorum",
+     "thumbnail": "https://f4.bcbits.com/img/a2329024095_5.jpg",
+     "webpage_url": "https://labyrinthusstellarum.bandcamp.com/track/gates-to-the-hidden-world",
+     "album": "The Hidden World",
+     "album_url": "https://labyrinthusstellarum.bandcamp.com/album/the-hidden-world",
+     "duration": 256.167
+    },
+    {
+     "id": "92c0ca746614",
+     "title": "Lords of the Skies",
+     "artist": "Arx Magorum",
+     "thumbnail": "https://f4.bcbits.com/img/a2329024095_5.jpg",
+     "webpage_url": "https://labyrinthusstellarum.bandcamp.com/track/lords-of-the-skies",
+     "album": "The Hidden World",
+     "album_url": "https://labyrinthusstellarum.bandcamp.com/album/the-hidden-world",
+     "duration": 284.846
+    },
+    {
+     "id": "4cb9bc784d01",
+     "title": "Celestial Fortress",
+     "artist": "Arx Magorum",
+     "thumbnail": "https://f4.bcbits.com/img/a2329024095_5.jpg",
+     "webpage_url": "https://labyrinthusstellarum.bandcamp.com/track/celestial-fortress",
+     "album": "The Hidden World",
+     "album_url": "https://labyrinthusstellarum.bandcamp.com/album/the-hidden-world",
+     "duration": 357.98
+    },
+    {
+     "id": "3f09fe3cd691",
+     "title": "Mage Tower",
+     "artist": "Arx Magorum",
+     "thumbnail": "https://f4.bcbits.com/img/a2329024095_5.jpg",
+     "webpage_url": "https://labyrinthusstellarum.bandcamp.com/track/mage-tower",
+     "album": "The Hidden World",
+     "album_url": "https://labyrinthusstellarum.bandcamp.com/album/the-hidden-world",
+     "duration": 305.85
+    },
+    {
+     "id": "c9ac8350f82a",
+     "title": "Realm of Shadows",
+     "artist": "Arx Magorum",
+     "thumbnail": "https://f4.bcbits.com/img/a2329024095_5.jpg",
+     "webpage_url": "https://labyrinthusstellarum.bandcamp.com/track/realm-of-shadows",
+     "album": "The Hidden World",
+     "album_url": "https://labyrinthusstellarum.bandcamp.com/album/the-hidden-world",
+     "duration": 209.145
+    },
+    {
+     "id": "b5a1d577ab15",
+     "title": "Enchanted Forest",
+     "artist": "Arx Magorum",
+     "thumbnail": "https://f4.bcbits.com/img/a2329024095_5.jpg",
+     "webpage_url": "https://labyrinthusstellarum.bandcamp.com/track/enchanted-forest",
+     "album": "The Hidden World",
+     "album_url": "https://labyrinthusstellarum.bandcamp.com/album/the-hidden-world",
+     "duration": 250.915
+    },
+    {
+     "id": "088360f1eb5d",
+     "title": "River of Time",
+     "artist": "Arx Magorum",
+     "thumbnail": "https://f4.bcbits.com/img/a2329024095_5.jpg",
+     "webpage_url": "https://labyrinthusstellarum.bandcamp.com/track/river-of-time",
+     "album": "The Hidden World",
+     "album_url": "https://labyrinthusstellarum.bandcamp.com/album/the-hidden-world",
+     "duration": 314.694
+    },
+    {
+     "id": "8c8dcd483c7a",
+     "title": "Forgotten Valley",
+     "artist": "Arx Magorum",
+     "thumbnail": "https://f4.bcbits.com/img/a2329024095_5.jpg",
+     "webpage_url": "https://labyrinthusstellarum.bandcamp.com/track/forgotten-valley",
+     "album": "The Hidden World",
+     "album_url": "https://labyrinthusstellarum.bandcamp.com/album/the-hidden-world",
+     "duration": 283.744
+    },
+    {
+     "id": "48d96239158c",
+     "title": "Wayfarer",
+     "artist": "Arx Magorum",
+     "thumbnail": "https://f4.bcbits.com/img/a2329024095_5.jpg",
+     "webpage_url": "https://labyrinthusstellarum.bandcamp.com/track/wayfarer",
+     "album": "The Hidden World",
+     "album_url": "https://labyrinthusstellarum.bandcamp.com/album/the-hidden-world",
+     "duration": 271.517
+    }
+   ]
   }
  ]
 }
