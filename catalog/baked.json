@@ -90001,6 +90001,92 @@
      "duration": 271.517
     }
    ]
+  },
+  {
+   "message_id": 1228,
+   "message_date": "2026-12-07T19:14:27+00:00",
+   "tracks": [
+    {
+     "id": "a1cb6f933c1f",
+     "title": "The Serpent Realm (Prologue)",
+     "artist": "Bloodlike Firmament",
+     "thumbnail": "https://f4.bcbits.com/img/a2693176336_5.jpg",
+     "webpage_url": "https://bloodlikefirmament.bandcamp.com/track/the-serpent-realm-prologue",
+     "album": "Unveiling The Mysteries of the Serpent Realm",
+     "album_url": "https://bloodlikefirmament.bandcamp.com/album/unveiling-the-mysteries-of-the-serpent-realm",
+     "duration": 189.698
+    },
+    {
+     "id": "186d49f3b23b",
+     "title": "The Keeper of Secrets",
+     "artist": "Bloodlike Firmament",
+     "thumbnail": "https://f4.bcbits.com/img/a2693176336_5.jpg",
+     "webpage_url": "https://bloodlikefirmament.bandcamp.com/track/the-keeper-of-secrets",
+     "album": "Unveiling The Mysteries of the Serpent Realm",
+     "album_url": "https://bloodlikefirmament.bandcamp.com/album/unveiling-the-mysteries-of-the-serpent-realm",
+     "duration": 255.705
+    },
+    {
+     "id": "d231b7f5b438",
+     "title": "In Times When The Plague Dwelled Among Mortals",
+     "artist": "Bloodlike Firmament",
+     "thumbnail": "https://f4.bcbits.com/img/a2693176336_5.jpg",
+     "webpage_url": "https://bloodlikefirmament.bandcamp.com/track/in-times-when-the-plague-dwelled-among-mortals",
+     "album": "Unveiling The Mysteries of the Serpent Realm",
+     "album_url": "https://bloodlikefirmament.bandcamp.com/album/unveiling-the-mysteries-of-the-serpent-realm",
+     "duration": 386.895
+    },
+    {
+     "id": "376b1879a1be",
+     "title": "The Whispers of The Lonely Tower",
+     "artist": "Bloodlike Firmament",
+     "thumbnail": "https://f4.bcbits.com/img/a2693176336_5.jpg",
+     "webpage_url": "https://bloodlikefirmament.bandcamp.com/track/the-whispers-of-the-lonely-tower",
+     "album": "Unveiling The Mysteries of the Serpent Realm",
+     "album_url": "https://bloodlikefirmament.bandcamp.com/album/unveiling-the-mysteries-of-the-serpent-realm",
+     "duration": 308.647
+    },
+    {
+     "id": "bcaa8fa15f8a",
+     "title": "The Pale Procession",
+     "artist": "Bloodlike Firmament",
+     "thumbnail": "https://f4.bcbits.com/img/a2693176336_5.jpg",
+     "webpage_url": "https://bloodlikefirmament.bandcamp.com/track/the-pale-procession",
+     "album": "Unveiling The Mysteries of the Serpent Realm",
+     "album_url": "https://bloodlikefirmament.bandcamp.com/album/unveiling-the-mysteries-of-the-serpent-realm",
+     "duration": 439.536
+    },
+    {
+     "id": "3d0087e1e133",
+     "title": "Ancient Rites Beneath The Silver Moon",
+     "artist": "Bloodlike Firmament",
+     "thumbnail": "https://f4.bcbits.com/img/a2693176336_5.jpg",
+     "webpage_url": "https://bloodlikefirmament.bandcamp.com/track/ancient-rites-beneath-the-silver-moon",
+     "album": "Unveiling The Mysteries of the Serpent Realm",
+     "album_url": "https://bloodlikefirmament.bandcamp.com/album/unveiling-the-mysteries-of-the-serpent-realm",
+     "duration": 390.331
+    },
+    {
+     "id": "7b5595e17418",
+     "title": "The Last Vigil Under The Firmament",
+     "artist": "Bloodlike Firmament",
+     "thumbnail": "https://f4.bcbits.com/img/a2693176336_5.jpg",
+     "webpage_url": "https://bloodlikefirmament.bandcamp.com/track/the-last-vigil-under-the-firmament",
+     "album": "Unveiling The Mysteries of the Serpent Realm",
+     "album_url": "https://bloodlikefirmament.bandcamp.com/album/unveiling-the-mysteries-of-the-serpent-realm",
+     "duration": 425.99
+    },
+    {
+     "id": "837c26523672",
+     "title": "Epilogue",
+     "artist": "Bloodlike Firmament",
+     "thumbnail": "https://f4.bcbits.com/img/a2693176336_5.jpg",
+     "webpage_url": "https://bloodlikefirmament.bandcamp.com/track/epilogue",
+     "album": "Unveiling The Mysteries of the Serpent Realm",
+     "album_url": "https://bloodlikefirmament.bandcamp.com/album/unveiling-the-mysteries-of-the-serpent-realm",
+     "duration": 186.944
+    }
+   ]
   }
  ]
 }
