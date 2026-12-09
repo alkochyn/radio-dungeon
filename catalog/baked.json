@@ -90203,6 +90203,22 @@
      "duration": 352
     }
    ]
+  },
+  {
+   "message_id": 1230,
+   "message_date": "2026-12-09T19:12:31+00:00",
+   "tracks": [
+    {
+     "id": "d7def7ecb1d4",
+     "title": "Чёрный Котёл",
+     "artist": "Ghost Village",
+     "thumbnail": "https://f4.bcbits.com/img/a3364828700_5.jpg",
+     "webpage_url": "https://ghostvillage.bandcamp.com/track/--34",
+     "album": "Чёрный Котёл",
+     "album_url": "https://ghostvillage.bandcamp.com/track/--34",
+     "duration": 182.769
+    }
+   ]
   }
  ]
 }
