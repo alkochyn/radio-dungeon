@@ -90219,6 +90219,102 @@
      "duration": 182.769
     }
    ]
+  },
+  {
+   "message_id": 1231,
+   "message_date": "2026-12-11T02:07:29+00:00",
+   "tracks": [
+    {
+     "id": "63dca25ed14a",
+     "title": "Rott - Forgotten Dream",
+     "artist": "Rott",
+     "thumbnail": "https://f4.bcbits.com/img/a3913275171_5.jpg",
+     "webpage_url": "https://ghostvillage.bandcamp.com/track/forgotten-dream",
+     "album": "Shadows Of Serenity",
+     "album_url": "https://ghostvillage.bandcamp.com/album/shadows-of-serenity",
+     "duration": 164.624
+    },
+    {
+     "id": "70ace5c7f8a0",
+     "title": "Rott - The Prophet Cat",
+     "artist": "Rott",
+     "thumbnail": "https://f4.bcbits.com/img/a3913275171_5.jpg",
+     "webpage_url": "https://ghostvillage.bandcamp.com/track/the-prophet-cat",
+     "album": "Shadows Of Serenity",
+     "album_url": "https://ghostvillage.bandcamp.com/album/shadows-of-serenity",
+     "duration": 239.909
+    },
+    {
+     "id": "6f60acb7778e",
+     "title": "Rott - Basket of Blueberries",
+     "artist": "Rott",
+     "thumbnail": "https://f4.bcbits.com/img/a3913275171_5.jpg",
+     "webpage_url": "https://ghostvillage.bandcamp.com/track/basket-of-blueberries",
+     "album": "Shadows Of Serenity",
+     "album_url": "https://ghostvillage.bandcamp.com/album/shadows-of-serenity",
+     "duration": 232.8
+    },
+    {
+     "id": "a6fb8e072305",
+     "title": "Rott - Mushroom Waltz",
+     "artist": "Rott",
+     "thumbnail": "https://f4.bcbits.com/img/a3913275171_5.jpg",
+     "webpage_url": "https://ghostvillage.bandcamp.com/track/mushroom-waltz",
+     "album": "Shadows Of Serenity",
+     "album_url": "https://ghostvillage.bandcamp.com/album/shadows-of-serenity",
+     "duration": 187.33
+    },
+    {
+     "id": "1689e87b233d",
+     "title": "Дальняя Дорога",
+     "artist": "Ghost Village",
+     "thumbnail": "https://f4.bcbits.com/img/a3913275171_5.jpg",
+     "webpage_url": "https://ghostvillage.bandcamp.com/track/--35",
+     "album": "Shadows Of Serenity",
+     "album_url": "https://ghostvillage.bandcamp.com/album/shadows-of-serenity",
+     "duration": 72.4615
+    },
+    {
+     "id": "3d7168b5537a",
+     "title": "Кръчма",
+     "artist": "Ghost Village",
+     "thumbnail": "https://f4.bcbits.com/img/a3913275171_5.jpg",
+     "webpage_url": "https://ghostvillage.bandcamp.com/track/--36",
+     "album": "Shadows Of Serenity",
+     "album_url": "https://ghostvillage.bandcamp.com/album/shadows-of-serenity",
+     "duration": 115.385
+    },
+    {
+     "id": "572a139f4e15",
+     "title": "Мой Кот Украл Шляпу И Возомнил Себя Колдуном!",
+     "artist": "Ghost Village",
+     "thumbnail": "https://f4.bcbits.com/img/a3913275171_5.jpg",
+     "webpage_url": "https://ghostvillage.bandcamp.com/track/--37",
+     "album": "Shadows Of Serenity",
+     "album_url": "https://ghostvillage.bandcamp.com/album/shadows-of-serenity",
+     "duration": 136.933
+    },
+    {
+     "id": "94157b7c4dd2",
+     "title": "Нога попала в колесо",
+     "artist": "Ghost Village",
+     "thumbnail": "https://f4.bcbits.com/img/a3913275171_5.jpg",
+     "webpage_url": "https://ghostvillage.bandcamp.com/track/--38",
+     "album": "Shadows Of Serenity",
+     "album_url": "https://ghostvillage.bandcamp.com/album/shadows-of-serenity",
+     "duration": 115.385
+    },
+    {
+     "id": "4036dbe53dd4",
+     "title": "Мы Не Дождёмся Этой Весны...",
+     "artist": "Ghost Village",
+     "thumbnail": "https://f4.bcbits.com/img/a3913275171_5.jpg",
+     "webpage_url": "https://ghostvillage.bandcamp.com/track/--39",
+     "album": "Shadows Of Serenity",
+     "album_url": "https://ghostvillage.bandcamp.com/album/shadows-of-serenity",
+     "duration": 205.577
+    }
+   ]
   }
  ]
 }
