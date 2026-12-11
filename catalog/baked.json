@@ -90315,6 +90315,112 @@
      "duration": 205.577
     }
    ]
+  },
+  {
+   "message_id": 1232,
+   "message_date": "2026-12-11T19:51:23+00:00",
+   "tracks": [
+    {
+     "id": "f500349ed6b1",
+     "title": "Embryon",
+     "artist": "Loot the Body",
+     "thumbnail": "https://f4.bcbits.com/img/a3945713368_5.jpg",
+     "webpage_url": "https://lootthebody.bandcamp.com/track/embryon",
+     "album": "Wizard Mode: Sonic Journeys Through the Pinball Synthscape",
+     "album_url": "https://lootthebody.bandcamp.com/album/wizard-mode-sonic-journeys-through-the-pinball-synthscape",
+     "duration": 168
+    },
+    {
+     "id": "017eb703d0fa",
+     "title": "Swords of Fury",
+     "artist": "Loot the Body",
+     "thumbnail": "https://f4.bcbits.com/img/a3945713368_5.jpg",
+     "webpage_url": "https://lootthebody.bandcamp.com/track/swords-of-fury",
+     "album": "Wizard Mode: Sonic Journeys Through the Pinball Synthscape",
+     "album_url": "https://lootthebody.bandcamp.com/album/wizard-mode-sonic-journeys-through-the-pinball-synthscape",
+     "duration": 217.846
+    },
+    {
+     "id": "53f28c73d0a3",
+     "title": "Gorgar",
+     "artist": "Loot the Body",
+     "thumbnail": "https://f4.bcbits.com/img/a3945713368_5.jpg",
+     "webpage_url": "https://lootthebody.bandcamp.com/track/gorgar",
+     "album": "Wizard Mode: Sonic Journeys Through the Pinball Synthscape",
+     "album_url": "https://lootthebody.bandcamp.com/album/wizard-mode-sonic-journeys-through-the-pinball-synthscape",
+     "duration": 168
+    },
+    {
+     "id": "9fc1c8f39f5a",
+     "title": "Centaur",
+     "artist": "Loot the Body",
+     "thumbnail": "https://f4.bcbits.com/img/a3945713368_5.jpg",
+     "webpage_url": "https://lootthebody.bandcamp.com/track/centaur",
+     "album": "Wizard Mode: Sonic Journeys Through the Pinball Synthscape",
+     "album_url": "https://lootthebody.bandcamp.com/album/wizard-mode-sonic-journeys-through-the-pinball-synthscape",
+     "duration": 174.857
+    },
+    {
+     "id": "d8ae19e65524",
+     "title": "Cosmic Gunfight",
+     "artist": "Loot the Body",
+     "thumbnail": "https://f4.bcbits.com/img/a3945713368_5.jpg",
+     "webpage_url": "https://lootthebody.bandcamp.com/track/cosmic-gunfight",
+     "album": "Wizard Mode: Sonic Journeys Through the Pinball Synthscape",
+     "album_url": "https://lootthebody.bandcamp.com/album/wizard-mode-sonic-journeys-through-the-pinball-synthscape",
+     "duration": 144.961
+    },
+    {
+     "id": "7b3068c96754",
+     "title": "Flipping the Starless Sea",
+     "artist": "Loot the Body",
+     "thumbnail": "https://f4.bcbits.com/img/a3945713368_5.jpg",
+     "webpage_url": "https://lootthebody.bandcamp.com/track/flipping-the-starless-sea",
+     "album": "Wizard Mode: Sonic Journeys Through the Pinball Synthscape",
+     "album_url": "https://lootthebody.bandcamp.com/album/wizard-mode-sonic-journeys-through-the-pinball-synthscape",
+     "duration": 290
+    },
+    {
+     "id": "d677da383347",
+     "title": "The Dark Master",
+     "artist": "Loot the Body",
+     "thumbnail": "https://f4.bcbits.com/img/a3945713368_5.jpg",
+     "webpage_url": "https://lootthebody.bandcamp.com/track/the-dark-master",
+     "album": "Wizard Mode: Sonic Journeys Through the Pinball Synthscape",
+     "album_url": "https://lootthebody.bandcamp.com/album/wizard-mode-sonic-journeys-through-the-pinball-synthscape",
+     "duration": 180
+    },
+    {
+     "id": "7a3474541b67",
+     "title": "Con Crud",
+     "artist": "Loot the Body",
+     "thumbnail": "https://f4.bcbits.com/img/a3945713368_5.jpg",
+     "webpage_url": "https://lootthebody.bandcamp.com/track/con-crud",
+     "album": "Wizard Mode: Sonic Journeys Through the Pinball Synthscape",
+     "album_url": "https://lootthebody.bandcamp.com/album/wizard-mode-sonic-journeys-through-the-pinball-synthscape",
+     "duration": 161.457
+    },
+    {
+     "id": "983c31be83a4",
+     "title": "Fantasy Heartbreaker",
+     "artist": "Loot the Body",
+     "thumbnail": "https://f4.bcbits.com/img/a3945713368_5.jpg",
+     "webpage_url": "https://lootthebody.bandcamp.com/track/fantasy-heartbreaker",
+     "album": "Wizard Mode: Sonic Journeys Through the Pinball Synthscape",
+     "album_url": "https://lootthebody.bandcamp.com/album/wizard-mode-sonic-journeys-through-the-pinball-synthscape",
+     "duration": 131.201
+    },
+    {
+     "id": "dead049af679",
+     "title": "One Hundred Nineteen Million",
+     "artist": "Loot the Body",
+     "thumbnail": "https://f4.bcbits.com/img/a3945713368_5.jpg",
+     "webpage_url": "https://lootthebody.bandcamp.com/track/one-hundred-nineteen-million",
+     "album": "Wizard Mode: Sonic Journeys Through the Pinball Synthscape",
+     "album_url": "https://lootthebody.bandcamp.com/album/wizard-mode-sonic-journeys-through-the-pinball-synthscape",
+     "duration": 176.728
+    }
+   ]
   }
  ]
 }
