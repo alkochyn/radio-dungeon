@@ -90421,6 +90421,112 @@
      "duration": 176.728
     }
    ]
+  },
+  {
+   "message_id": 1233,
+   "message_date": "2026-12-13T19:04:36+00:00",
+   "tracks": [
+    {
+     "id": "20275fec29de",
+     "title": "The Mines Have a Thousand Eyes",
+     "artist": "Deep Gnome",
+     "thumbnail": "https://f4.bcbits.com/img/a2728344134_5.jpg",
+     "webpage_url": "https://deepgnome.bandcamp.com/track/the-mines-have-a-thousand-eyes-2",
+     "album": "Svirfneblin",
+     "album_url": "https://deepgnome.bandcamp.com/album/svirfneblin",
+     "duration": 248.166
+    },
+    {
+     "id": "99b2dc042551",
+     "title": "Yearning for Diamonds",
+     "artist": "Deep Gnome",
+     "thumbnail": "https://f4.bcbits.com/img/a2728344134_5.jpg",
+     "webpage_url": "https://deepgnome.bandcamp.com/track/yearning-for-diamonds-2",
+     "album": "Svirfneblin",
+     "album_url": "https://deepgnome.bandcamp.com/album/svirfneblin",
+     "duration": 173.862
+    },
+    {
+     "id": "5738837f956d",
+     "title": "Daughter of Aardia",
+     "artist": "Deep Gnome",
+     "thumbnail": "https://f4.bcbits.com/img/a2728344134_5.jpg",
+     "webpage_url": "https://deepgnome.bandcamp.com/track/daughter-of-aardia-2",
+     "album": "Svirfneblin",
+     "album_url": "https://deepgnome.bandcamp.com/album/svirfneblin",
+     "duration": 142.654
+    },
+    {
+     "id": "221a0bc1c9a3",
+     "title": "Delving to Unknown Depths",
+     "artist": "Deep Gnome",
+     "thumbnail": "https://f4.bcbits.com/img/a2728344134_5.jpg",
+     "webpage_url": "https://deepgnome.bandcamp.com/track/delving-to-unknown-depths-2",
+     "album": "Svirfneblin",
+     "album_url": "https://deepgnome.bandcamp.com/album/svirfneblin",
+     "duration": 215.472
+    },
+    {
+     "id": "8d645d8ae410",
+     "title": "Reaching the Beating Heart of the Mountain",
+     "artist": "Deep Gnome",
+     "thumbnail": "https://f4.bcbits.com/img/a2728344134_5.jpg",
+     "webpage_url": "https://deepgnome.bandcamp.com/track/reaching-the-beating-heart-of-the-mountain-2",
+     "album": "Svirfneblin",
+     "album_url": "https://deepgnome.bandcamp.com/album/svirfneblin",
+     "duration": 176.84
+    },
+    {
+     "id": "b319699d468d",
+     "title": "Nymora's Dream",
+     "artist": "Deep Gnome",
+     "thumbnail": "https://f4.bcbits.com/img/a2728344134_5.jpg",
+     "webpage_url": "https://deepgnome.bandcamp.com/track/nymoras-dream-2",
+     "album": "Svirfneblin",
+     "album_url": "https://deepgnome.bandcamp.com/album/svirfneblin",
+     "duration": 222.903
+    },
+    {
+     "id": "c37f8a7d9b23",
+     "title": "The Glimmering Underdark",
+     "artist": "Deep Gnome",
+     "thumbnail": "https://f4.bcbits.com/img/a2728344134_5.jpg",
+     "webpage_url": "https://deepgnome.bandcamp.com/track/the-glimmering-underdark",
+     "album": "Svirfneblin",
+     "album_url": "https://deepgnome.bandcamp.com/album/svirfneblin",
+     "duration": 190.215
+    },
+    {
+     "id": "bbecaacb8200",
+     "title": "Flittermouse",
+     "artist": "Deep Gnome",
+     "thumbnail": "https://f4.bcbits.com/img/a2728344134_5.jpg",
+     "webpage_url": "https://deepgnome.bandcamp.com/track/flittermouse",
+     "album": "Svirfneblin",
+     "album_url": "https://deepgnome.bandcamp.com/album/svirfneblin",
+     "duration": 141.168
+    },
+    {
+     "id": "d7ed8ac4e061",
+     "title": "Antediluvian Myths",
+     "artist": "Deep Gnome",
+     "thumbnail": "https://f4.bcbits.com/img/a2728344134_5.jpg",
+     "webpage_url": "https://deepgnome.bandcamp.com/track/antediluvian-myths",
+     "album": "Svirfneblin",
+     "album_url": "https://deepgnome.bandcamp.com/album/svirfneblin",
+     "duration": 203.584
+    },
+    {
+     "id": "06919651b5b5",
+     "title": "Opal Moonlight Luster",
+     "artist": "Deep Gnome",
+     "thumbnail": "https://f4.bcbits.com/img/a2728344134_5.jpg",
+     "webpage_url": "https://deepgnome.bandcamp.com/track/opal-moonlight-luster",
+     "album": "Svirfneblin",
+     "album_url": "https://deepgnome.bandcamp.com/album/svirfneblin",
+     "duration": 306.123
+    }
+   ]
   }
  ]
 }
