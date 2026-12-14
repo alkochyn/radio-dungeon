@@ -90653,6 +90653,112 @@
      "duration": 312.444
     }
    ]
+  },
+  {
+   "message_id": 1235,
+   "message_date": "2026-12-14T19:09:34+00:00",
+   "tracks": [
+    {
+     "id": "6025d49f3b79",
+     "title": "The Old Mill at Dusk",
+     "artist": "The Burrow Knight",
+     "thumbnail": "https://f4.bcbits.com/img/a3824758339_5.jpg",
+     "webpage_url": "https://theburrowknight.bandcamp.com/track/the-old-mill-at-dusk",
+     "album": "Burrows Under the Old Mill",
+     "album_url": "https://theburrowknight.bandcamp.com/album/burrows-under-the-old-mill",
+     "duration": 179.016
+    },
+    {
+     "id": "38cba9102040",
+     "title": "A Hearth Beneath the Roots",
+     "artist": "The Burrow Knight",
+     "thumbnail": "https://f4.bcbits.com/img/a3824758339_5.jpg",
+     "webpage_url": "https://theburrowknight.bandcamp.com/track/a-hearth-beneath-the-roots",
+     "album": "Burrows Under the Old Mill",
+     "album_url": "https://theburrowknight.bandcamp.com/album/burrows-under-the-old-mill",
+     "duration": 169.286
+    },
+    {
+     "id": "59cc0cbee42b",
+     "title": "The Last Fair",
+     "artist": "The Burrow Knight",
+     "thumbnail": "https://f4.bcbits.com/img/a3824758339_5.jpg",
+     "webpage_url": "https://theburrowknight.bandcamp.com/track/the-last-fair",
+     "album": "Burrows Under the Old Mill",
+     "album_url": "https://theburrowknight.bandcamp.com/album/burrows-under-the-old-mill",
+     "duration": 181.724
+    },
+    {
+     "id": "ba3c469ebff1",
+     "title": "Shadows Over Fernhollow",
+     "artist": "The Burrow Knight",
+     "thumbnail": "https://f4.bcbits.com/img/a3824758339_5.jpg",
+     "webpage_url": "https://theburrowknight.bandcamp.com/track/shadows-over-fernhollow",
+     "album": "Burrows Under the Old Mill",
+     "album_url": "https://theburrowknight.bandcamp.com/album/burrows-under-the-old-mill",
+     "duration": 180.996
+    },
+    {
+     "id": "902a724673e8",
+     "title": "The Burning of the Old Mill",
+     "artist": "The Burrow Knight",
+     "thumbnail": "https://f4.bcbits.com/img/a3824758339_5.jpg",
+     "webpage_url": "https://theburrowknight.bandcamp.com/track/the-burning-of-the-old-mill",
+     "album": "Burrows Under the Old Mill",
+     "album_url": "https://theburrowknight.bandcamp.com/album/burrows-under-the-old-mill",
+     "duration": 301.353
+    },
+    {
+     "id": "e0ab68e75a70",
+     "title": "Where the Burrows End",
+     "artist": "The Burrow Knight",
+     "thumbnail": "https://f4.bcbits.com/img/a3824758339_5.jpg",
+     "webpage_url": "https://theburrowknight.bandcamp.com/track/where-the-burrows-end",
+     "album": "Burrows Under the Old Mill",
+     "album_url": "https://theburrowknight.bandcamp.com/album/burrows-under-the-old-mill",
+     "duration": 89.285
+    },
+    {
+     "id": "6353c8ebacd9",
+     "title": "Merry Dreams Hurt More",
+     "artist": "The Burrow Knight",
+     "thumbnail": "https://f4.bcbits.com/img/a3824758339_5.jpg",
+     "webpage_url": "https://theburrowknight.bandcamp.com/track/merry-dreams-hurt-more",
+     "album": "Burrows Under the Old Mill",
+     "album_url": "https://theburrowknight.bandcamp.com/album/burrows-under-the-old-mill",
+     "duration": 85.1809
+    },
+    {
+     "id": "46867dbbb6d7",
+     "title": "The Lost One",
+     "artist": "The Burrow Knight",
+     "thumbnail": "https://f4.bcbits.com/img/a3824758339_5.jpg",
+     "webpage_url": "https://theburrowknight.bandcamp.com/track/the-lost-one",
+     "album": "Burrows Under the Old Mill",
+     "album_url": "https://theburrowknight.bandcamp.com/album/burrows-under-the-old-mill",
+     "duration": 242.548
+    },
+    {
+     "id": "24c6f976fced",
+     "title": "Blood Upon the Moss",
+     "artist": "The Burrow Knight",
+     "thumbnail": "https://f4.bcbits.com/img/a3824758339_5.jpg",
+     "webpage_url": "https://theburrowknight.bandcamp.com/track/blood-upon-the-moss",
+     "album": "Burrows Under the Old Mill",
+     "album_url": "https://theburrowknight.bandcamp.com/album/burrows-under-the-old-mill",
+     "duration": 160
+    },
+    {
+     "id": "31b26ec3873a",
+     "title": "Four Eyes, Two Hearts (Traditional Song Cover)",
+     "artist": "The Burrow Knight",
+     "thumbnail": "https://f4.bcbits.com/img/a3824758339_5.jpg",
+     "webpage_url": "https://theburrowknight.bandcamp.com/track/four-eyes-two-hearts-traditional-song-cover",
+     "album": "Burrows Under the Old Mill",
+     "album_url": "https://theburrowknight.bandcamp.com/album/burrows-under-the-old-mill",
+     "duration": 227.154
+    }
+   ]
   }
  ]
 }
