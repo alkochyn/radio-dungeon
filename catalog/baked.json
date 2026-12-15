@@ -90759,6 +90759,32 @@
      "duration": 227.154
     }
    ]
+  },
+  {
+   "message_id": 1236,
+   "message_date": "2026-12-15T19:34:40+00:00",
+   "tracks": [
+    {
+     "id": "848c198a03e3",
+     "title": "Pulse - Town on the Brink of Eventually // Mindcast // Requiem for an Empty Castle // Adrift Between Worlds (feat. Fortuna)",
+     "artist": "Phranick",
+     "thumbnail": "https://f4.bcbits.com/img/a2520034257_5.jpg",
+     "webpage_url": "https://phranick.bandcamp.com/track/pulse-town-on-the-brink-of-eventually-mindcast-requiem-for-an-empty-castle-adrift-between-worlds-feat-fortuna",
+     "album": "A Pulse Runs Through Us and the Weave is a Pulse",
+     "album_url": "https://phranick.bandcamp.com/album/a-pulse-runs-through-us-and-the-weave-is-a-pulse",
+     "duration": 1303.93
+    },
+    {
+     "id": "2af056646788",
+     "title": "Weave - Wherever the Magic Will Take Us // a hurricane, a revel // Dress Rehearsal Rag Pt. 1",
+     "artist": "Phranick",
+     "thumbnail": "https://f4.bcbits.com/img/a2520034257_5.jpg",
+     "webpage_url": "https://phranick.bandcamp.com/track/weave-wherever-the-magic-will-take-us-a-hurricane-a-revel-dress-rehearsal-rag-pt-1",
+     "album": "A Pulse Runs Through Us and the Weave is a Pulse",
+     "album_url": "https://phranick.bandcamp.com/album/a-pulse-runs-through-us-and-the-weave-is-a-pulse",
+     "duration": 1383.54
+    }
+   ]
   }
  ]
 }
