@@ -90785,6 +90785,42 @@
      "duration": 1383.54
     }
    ]
+  },
+  {
+   "message_id": 1237,
+   "message_date": "2026-12-16T19:00:05+00:00",
+   "tracks": [
+    {
+     "id": "5fe4b9f41706",
+     "title": "Apex Herbivore (3000AD)",
+     "artist": "Thagomizer",
+     "thumbnail": "https://f4.bcbits.com/img/a1696121010_5.jpg",
+     "webpage_url": "https://thagomizer.bandcamp.com/track/apex-herbivore-3000ad",
+     "album": "Thagomizer 3000AD",
+     "album_url": "https://thagomizer.bandcamp.com/album/thagomizer-3000ad",
+     "duration": 359.715
+    },
+    {
+     "id": "bfdb05bf2511",
+     "title": "Impact Winter (3000AD)",
+     "artist": "Thagomizer",
+     "thumbnail": "https://f4.bcbits.com/img/a1696121010_5.jpg",
+     "webpage_url": "https://thagomizer.bandcamp.com/track/impact-winter-3000ad",
+     "album": "Thagomizer 3000AD",
+     "album_url": "https://thagomizer.bandcamp.com/album/thagomizer-3000ad",
+     "duration": 668.8
+    },
+    {
+     "id": "8d74126c0c80",
+     "title": "The Bone Wars (3000AD)",
+     "artist": "Thagomizer",
+     "thumbnail": "https://f4.bcbits.com/img/a1696121010_5.jpg",
+     "webpage_url": "https://thagomizer.bandcamp.com/track/the-bone-wars-3000ad",
+     "album": "Thagomizer 3000AD",
+     "album_url": "https://thagomizer.bandcamp.com/album/thagomizer-3000ad",
+     "duration": 610.56
+    }
+   ]
   }
  ]
 }
