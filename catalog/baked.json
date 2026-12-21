@@ -90897,6 +90897,112 @@
      "duration": 46.0577
     }
    ]
+  },
+  {
+   "message_id": 1239,
+   "message_date": "2026-12-21T20:33:06+00:00",
+   "tracks": [
+    {
+     "id": "ef8b44f4a37b",
+     "title": "Cathedral Of Salt",
+     "artist": "Wulfsige",
+     "thumbnail": "https://f4.bcbits.com/img/a2190542196_5.jpg",
+     "webpage_url": "https://wulfsige.bandcamp.com/track/cathedral-of-salt",
+     "album": "Farewell, Wanderer",
+     "album_url": "https://wulfsige.bandcamp.com/album/farewell-wanderer",
+     "duration": 212.996
+    },
+    {
+     "id": "1d6c1196bb14",
+     "title": "The Old Road",
+     "artist": "Wulfsige",
+     "thumbnail": "https://f4.bcbits.com/img/a2190542196_5.jpg",
+     "webpage_url": "https://wulfsige.bandcamp.com/track/the-old-road",
+     "album": "Farewell, Wanderer",
+     "album_url": "https://wulfsige.bandcamp.com/album/farewell-wanderer",
+     "duration": 220.048
+    },
+    {
+     "id": "f4d1a52113b4",
+     "title": "Knight Of The Old Vault",
+     "artist": "Wulfsige",
+     "thumbnail": "https://f4.bcbits.com/img/a2190542196_5.jpg",
+     "webpage_url": "https://wulfsige.bandcamp.com/track/knight-of-the-old-vault",
+     "album": "Farewell, Wanderer",
+     "album_url": "https://wulfsige.bandcamp.com/album/farewell-wanderer",
+     "duration": 284.067
+    },
+    {
+     "id": "d07f6af88416",
+     "title": "The Black Monolith",
+     "artist": "Wulfsige",
+     "thumbnail": "https://f4.bcbits.com/img/a2190542196_5.jpg",
+     "webpage_url": "https://wulfsige.bandcamp.com/track/the-black-monolith",
+     "album": "Farewell, Wanderer",
+     "album_url": "https://wulfsige.bandcamp.com/album/farewell-wanderer",
+     "duration": 346.395
+    },
+    {
+     "id": "34cb275464d4",
+     "title": "Into Exile",
+     "artist": "Wulfsige",
+     "thumbnail": "https://f4.bcbits.com/img/a2190542196_5.jpg",
+     "webpage_url": "https://wulfsige.bandcamp.com/track/into-exile",
+     "album": "Farewell, Wanderer",
+     "album_url": "https://wulfsige.bandcamp.com/album/farewell-wanderer",
+     "duration": 220.449
+    },
+    {
+     "id": "66486513032f",
+     "title": "Fields Of Blight",
+     "artist": "Wulfsige",
+     "thumbnail": "https://f4.bcbits.com/img/a2190542196_5.jpg",
+     "webpage_url": "https://wulfsige.bandcamp.com/track/fields-of-blight",
+     "album": "Farewell, Wanderer",
+     "album_url": "https://wulfsige.bandcamp.com/album/farewell-wanderer",
+     "duration": 220.662
+    },
+    {
+     "id": "9e7b6d80dc85",
+     "title": "Beneath Twin Moons",
+     "artist": "Wulfsige",
+     "thumbnail": "https://f4.bcbits.com/img/a2190542196_5.jpg",
+     "webpage_url": "https://wulfsige.bandcamp.com/track/beneath-twin-moons",
+     "album": "Farewell, Wanderer",
+     "album_url": "https://wulfsige.bandcamp.com/album/farewell-wanderer",
+     "duration": 271.188
+    },
+    {
+     "id": "f261f89864a8",
+     "title": "Across The Starlit Sea",
+     "artist": "Wulfsige",
+     "thumbnail": "https://f4.bcbits.com/img/a2190542196_5.jpg",
+     "webpage_url": "https://wulfsige.bandcamp.com/track/across-the-starlit-sea",
+     "album": "Farewell, Wanderer",
+     "album_url": "https://wulfsige.bandcamp.com/album/farewell-wanderer",
+     "duration": 246.286
+    },
+    {
+     "id": "3e7205e4893f",
+     "title": "The Uncarved Threshold",
+     "artist": "Wulfsige",
+     "thumbnail": "https://f4.bcbits.com/img/a2190542196_5.jpg",
+     "webpage_url": "https://wulfsige.bandcamp.com/track/the-uncarved-threshold",
+     "album": "Farewell, Wanderer",
+     "album_url": "https://wulfsige.bandcamp.com/album/farewell-wanderer",
+     "duration": 285.143
+    },
+    {
+     "id": "9dc6b8e48329",
+     "title": "Farewell, Wanderer",
+     "artist": "Wulfsige",
+     "thumbnail": "https://f4.bcbits.com/img/a2190542196_5.jpg",
+     "webpage_url": "https://wulfsige.bandcamp.com/track/farewell-wanderer",
+     "album": "Farewell, Wanderer",
+     "album_url": "https://wulfsige.bandcamp.com/album/farewell-wanderer",
+     "duration": 351.429
+    }
+   ]
   }
  ]
 }
