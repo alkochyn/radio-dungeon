@@ -1210,6 +1210,33 @@ seekEl?.addEventListener("change", () => {
 // only way to offer it would be to steal the tap that mutes.
 const canHover = window.matchMedia("(hover: hover)");
 
+// The level is kept in this browser, so a returning listener is not met at full blast.
+// Mute is kept along with it: the player comes back the way it was left, and the
+// speaker in the strip already says so.
+const VOLUME_KEY = "rd_player_volume_v1";
+
+function loadVolume() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(VOLUME_KEY) || "null");
+    if (!saved || typeof saved.level !== "number") return;
+    audio.volume = Math.min(1, Math.max(0, saved.level));
+    audio.muted = saved.muted === true;
+  } catch (e) {
+    // corrupt or blocked storage - full volume, as for a first visit
+  }
+}
+
+function saveVolume() {
+  try {
+    localStorage.setItem(
+      VOLUME_KEY,
+      JSON.stringify({ level: audio.volume, muted: audio.muted })
+    );
+  } catch (e) {
+    // storage unavailable - the level just won't survive a reload
+  }
+}
+
 let volHideTimer = null;
 
 // The popup hangs off the slot, not off the button it belongs to: the transport pill
@@ -1346,12 +1373,14 @@ window.addEventListener("resize", repositionOpenVolume);
 // Whatever moves the level - this control, a keyboard, the browser's own media keys -
 // the strip says the same thing about it.
 onAudio("volumechange", syncVolume);
+onAudio("volumechange", saveVolume);
 
 // A pointer that leaves for a phone-shaped window takes the column with it.
 canHover.addEventListener("change", () => {
   if (!canHover.matches && volPopEl) volPopEl.hidden = true;
 });
 
+loadVolume();
 syncVolume();
 
 onAudio("timeupdate", syncTransport);
