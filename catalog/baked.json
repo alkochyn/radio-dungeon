@@ -91003,6 +91003,52 @@
      "duration": 351.429
     }
    ]
+  },
+  {
+   "message_id": 1240,
+   "message_date": "2026-12-23T01:01:43+00:00",
+   "tracks": [
+    {
+     "id": "ace7cb8871ad",
+     "title": "Jul nærmer seg",
+     "artist": "Skogsfolk",
+     "thumbnail": "https://f4.bcbits.com/img/a0822888278_5.jpg",
+     "webpage_url": "https://runa5.bandcamp.com/track/jul-n-rmer-seg",
+     "album": "Jul nærmer seg",
+     "album_url": "https://runa5.bandcamp.com/album/jul-n-rmer-seg",
+     "duration": 166.613
+    },
+    {
+     "id": "f5d2fd2ca370",
+     "title": "Mørketiden",
+     "artist": "Skogsfolk",
+     "thumbnail": "https://f4.bcbits.com/img/a0822888278_5.jpg",
+     "webpage_url": "https://runa5.bandcamp.com/track/m-rketiden",
+     "album": "Jul nærmer seg",
+     "album_url": "https://runa5.bandcamp.com/album/jul-n-rmer-seg",
+     "duration": 163.499
+    },
+    {
+     "id": "3a0fb0c12afb",
+     "title": "Julestjernen",
+     "artist": "Skogsfolk",
+     "thumbnail": "https://f4.bcbits.com/img/a0822888278_5.jpg",
+     "webpage_url": "https://runa5.bandcamp.com/track/julestjernen",
+     "album": "Jul nærmer seg",
+     "album_url": "https://runa5.bandcamp.com/album/jul-n-rmer-seg",
+     "duration": 239.488
+    },
+    {
+     "id": "fad8e7e0e01a",
+     "title": "Vandrere, landstrykere",
+     "artist": "Skogsfolk",
+     "thumbnail": "https://f4.bcbits.com/img/a0822888278_5.jpg",
+     "webpage_url": "https://runa5.bandcamp.com/track/vandrere-landstrykere",
+     "album": "Jul nærmer seg",
+     "album_url": "https://runa5.bandcamp.com/album/jul-n-rmer-seg",
+     "duration": 190.823
+    }
+   ]
   }
  ]
 }
