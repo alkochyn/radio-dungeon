@@ -91115,6 +91115,122 @@
      "duration": 356.308
     }
    ]
+  },
+  {
+   "message_id": 1242,
+   "message_date": "2026-12-25T22:53:10+00:00",
+   "tracks": [
+    {
+     "id": "a04a69d5b623",
+     "title": "a light in the unbound night",
+     "artist": "Fragmented Memories",
+     "thumbnail": "https://f4.bcbits.com/img/a2524451492_5.jpg",
+     "webpage_url": "https://fragmentedmemories.bandcamp.com/track/a-light-in-the-unbound-night",
+     "album": "what remains after forgetting",
+     "album_url": "https://fragmentedmemories.bandcamp.com/album/what-remains-after-forgetting",
+     "duration": 211.432
+    },
+    {
+     "id": "35ab1b46c2aa",
+     "title": "came so far to find",
+     "artist": "Fragmented Memories",
+     "thumbnail": "https://f4.bcbits.com/img/a2524451492_5.jpg",
+     "webpage_url": "https://fragmentedmemories.bandcamp.com/track/came-so-far-to-find",
+     "album": "what remains after forgetting",
+     "album_url": "https://fragmentedmemories.bandcamp.com/album/what-remains-after-forgetting",
+     "duration": 191.318
+    },
+    {
+     "id": "3dbe7fcf7e58",
+     "title": "between worlds",
+     "artist": "Fragmented Memories",
+     "thumbnail": "https://f4.bcbits.com/img/a2524451492_5.jpg",
+     "webpage_url": "https://fragmentedmemories.bandcamp.com/track/between-worlds",
+     "album": "what remains after forgetting",
+     "album_url": "https://fragmentedmemories.bandcamp.com/album/what-remains-after-forgetting",
+     "duration": 242.181
+    },
+    {
+     "id": "b52042173040",
+     "title": "at the edges of sleep",
+     "artist": "Fragmented Memories",
+     "thumbnail": "https://f4.bcbits.com/img/a2524451492_5.jpg",
+     "webpage_url": "https://fragmentedmemories.bandcamp.com/track/at-the-edges-of-sleep",
+     "album": "what remains after forgetting",
+     "album_url": "https://fragmentedmemories.bandcamp.com/album/what-remains-after-forgetting",
+     "duration": 65.3905
+    },
+    {
+     "id": "6f6a09ea295c",
+     "title": "by an unearthly glow",
+     "artist": "Fragmented Memories",
+     "thumbnail": "https://f4.bcbits.com/img/a2524451492_5.jpg",
+     "webpage_url": "https://fragmentedmemories.bandcamp.com/track/by-an-unearthly-glow",
+     "album": "what remains after forgetting",
+     "album_url": "https://fragmentedmemories.bandcamp.com/album/what-remains-after-forgetting",
+     "duration": 307.481
+    },
+    {
+     "id": "c02dc82e7c2d",
+     "title": "swallowed up by darkness",
+     "artist": "Fragmented Memories",
+     "thumbnail": "https://f4.bcbits.com/img/a2524451492_5.jpg",
+     "webpage_url": "https://fragmentedmemories.bandcamp.com/track/swallowed-up-by-darkness",
+     "album": "what remains after forgetting",
+     "album_url": "https://fragmentedmemories.bandcamp.com/album/what-remains-after-forgetting",
+     "duration": 322.132
+    },
+    {
+     "id": "bce4d25f9721",
+     "title": "dreamt the waking",
+     "artist": "Fragmented Memories",
+     "thumbnail": "https://f4.bcbits.com/img/a2524451492_5.jpg",
+     "webpage_url": "https://fragmentedmemories.bandcamp.com/track/dreamt-the-waking",
+     "album": "what remains after forgetting",
+     "album_url": "https://fragmentedmemories.bandcamp.com/album/what-remains-after-forgetting",
+     "duration": 285.654
+    },
+    {
+     "id": "a165c6640e0e",
+     "title": "wrought into being",
+     "artist": "Fragmented Memories",
+     "thumbnail": "https://f4.bcbits.com/img/a2524451492_5.jpg",
+     "webpage_url": "https://fragmentedmemories.bandcamp.com/track/wrought-into-being",
+     "album": "what remains after forgetting",
+     "album_url": "https://fragmentedmemories.bandcamp.com/album/what-remains-after-forgetting",
+     "duration": 212.189
+    },
+    {
+     "id": "194c2d8a0c3c",
+     "title": "in this realm or some other",
+     "artist": "Fragmented Memories",
+     "thumbnail": "https://f4.bcbits.com/img/a2524451492_5.jpg",
+     "webpage_url": "https://fragmentedmemories.bandcamp.com/track/in-this-realm-or-some-other",
+     "album": "what remains after forgetting",
+     "album_url": "https://fragmentedmemories.bandcamp.com/album/what-remains-after-forgetting",
+     "duration": 109.15
+    },
+    {
+     "id": "7efd7dca3880",
+     "title": "lost spirits becoming",
+     "artist": "Fragmented Memories",
+     "thumbnail": "https://f4.bcbits.com/img/a2524451492_5.jpg",
+     "webpage_url": "https://fragmentedmemories.bandcamp.com/track/lost-spirits-becoming",
+     "album": "what remains after forgetting",
+     "album_url": "https://fragmentedmemories.bandcamp.com/album/what-remains-after-forgetting",
+     "duration": 242.924
+    },
+    {
+     "id": "1b04697f7dd5",
+     "title": "what remains after forgetting",
+     "artist": "Fragmented Memories",
+     "thumbnail": "https://f4.bcbits.com/img/a2524451492_5.jpg",
+     "webpage_url": "https://fragmentedmemories.bandcamp.com/track/what-remains-after-forgetting",
+     "album": "what remains after forgetting",
+     "album_url": "https://fragmentedmemories.bandcamp.com/album/what-remains-after-forgetting",
+     "duration": 122.298
+    }
+   ]
   }
  ]
 }
